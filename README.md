@@ -243,7 +243,7 @@ npx skills add https://github.com/gmh5225/awesome-ai-security --skill ai-powered
 ## AI Security Tools & Frameworks
 
 ### AI SOC & SecOps
-- https://github.com/Vigil-SOC/vigil [Vigil - open-source AI-native SOC: 12 specialized agents, multi-agent workflows, MCP integrations (SIEM/EDR/TI/sandbox/ticketing), FastAPI + React]
+- https://github.com/Vigil-SOC/vigil [Vigil SOC: widely deployed open-source (Apache 2.0) AI SOC with 13 specialized agents; runs from console, Claude Code or headless; secures AI agents (declared in Git, blocked at agentgateway after approval) and defends against agentic attacks; write-up: https://www.deeptempo.ai/blogs/agent-security-on-vigils-own-architecture]
 - https://github.com/ccjmcc/jevsec [JevSec - Jev-compatible decision-model security triage for short cross-request web behavior; combines deterministic rules with local Qwen3-4B, privacy-aware normalization, and shadow-mode review; MIT]
 
 ### AI Reverse Engineering
