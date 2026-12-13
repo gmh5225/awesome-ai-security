@@ -292,6 +292,7 @@ npx skills add https://github.com/gmh5225/awesome-ai-security --skill ai-powered
 - https://github.com/RogoLabs/VulnRadar [VulnRadar - Vulnerability radar via GitHub Actions: CVE watchlist, KEV/EPSS/PatchThis, issues, Discord/Slack/Teams]
 
 ### AI OSINT
+- https://usersearch.com/ [UserSearch - AI-assisted username, email and phone research with integrated premium data sources. Some username searches need no account; full platform access requires an account and premium data is paid.]
 - https://ai.cylect.io/ [AI OSINT]
 - https://github.com/apurvsinghgautam/robin/ [AI-Powered Dark Web OSINT Tool]
 - https://github.com/calesthio/Crucix [Crucix - self-hosted OSINT terminal: 27 open feeds (satellite, flights, conflict, markets), Jarvis dashboard, optional LLM alerts & Telegram/Discord bots]
