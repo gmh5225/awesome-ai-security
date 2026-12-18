@@ -708,6 +708,8 @@ npx skills add https://github.com/gmh5225/awesome-ai-security --skill ai-powered
 
 
 
+- https://github.com/yagobski/agentleak [AgentLeak - open-source benchmark for privacy leakage across internal channels in multi-agent LLM systems (7 channels, 1,000 scenarios, 4,979 traces; inter-agent 68.8% vs final-output 27.2%); IEEE Access 2026, DOI 10.1109/ACCESS.2026.3704541]
+
 ## Books
 
 - [Adversarial Machine Learning (Cambridge)](https://www.cambridge.org/core/books/adversarial-machine-learning/C42A9D49CBC626DF7B8E54E72974AA3B) - Building robust ML in adversarial environments
