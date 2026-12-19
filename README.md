@@ -359,6 +359,8 @@ npx skills add https://github.com/gmh5225/awesome-ai-security --skill ai-powered
 - https://github.com/baitelmal/centrol [centrol - local flight recorder for AI agents. Records tool calls, commands, and file mutations to a hash-chained ledger the agent has no write path to. Rollback with provenance, offline verification. Single Go binary, no daemon. Apache-2.0]
 - https://github.com/Frank-Masciopinto/ironheights [Ironheights - local-first static scanner for OpenClaw/ClawHub agent skills before install: prompt injection, hidden text, credential reads, remote-exec installs, persistence; integrity baseline + `verify` to catch later skill-file changes; reads files as data, no telemetry; `npx ironheights`; Apache-2.0]
 
+- https://github.com/UzJu/Axivow [Axivow - open-source self-hosted AIDR platform for AI agents (Claude Code, Codex, Cursor): AI BOM, Skill/MCP risk review, native-hook runtime policy, optional AI Gateway DLP, audit; MIT]
+
 ### AI Slop / PR Quality
 - https://github.com/peakoss/anti-slop [GitHub Action: detect and auto-close low-quality and AI slop PRs]
 - https://github.com/dmmulroy/anti-slop [anti-slop - vendored Oxlint rules that reject low-evidence TypeScript/JavaScript patterns (type-assertion/unknown/mock slop); agent skill installer; MIT]
